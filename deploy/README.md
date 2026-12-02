@@ -66,8 +66,3 @@ The Let's Encrypt IP certificate flow requires a recent Certbot (5.4 or newer
 for its webroot IP support). The Compose file uses the official Certbot 5.5.0
 image. Nginx and Certbot share persistent certificate storage; do not commit
 certificates or private keys.
-
-## Local HTTP stack
-
-The root `docker-compose.yml` remains an HTTP-only convenience stack. Use the
-deployment Compose files above when you need separate dev/prod HTTPS behavior.

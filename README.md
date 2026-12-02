@@ -84,16 +84,6 @@ Nginx nhận kết nối HTTP tại port `80`. Truy cập cửa hàng ở `http:
 
 Swagger UI có tại `http://your-domain-or-ip/api/v1/swagger/schema`.
 
-### Khởi chạy bằng script ở thư mục gốc
-
-Repo cũng có stack Compose ở `docker-compose.yml`. Script sau kiểm tra `.env`, chuẩn bị thư mục cần thiết, validate cấu hình và khởi động stack đó:
-
-```bash
-./setup.sh
-```
-
-Script hỗ trợ `--install-docker` để cài Docker Engine và Compose plugin trên Ubuntu nếu máy chưa có. Stack này dùng port `80` cho Nginx và `3309` cho MySQL.
-
 ## Dữ liệu và tài khoản quản trị
 
 MySQL chạy các script trong `initial_data/` khi volume dữ liệu được tạo lần đầu. Khi volume đã tồn tại, việc khởi động lại container không nạp lại dữ liệu bootstrap. Xóa volume sẽ xóa dữ liệu MySQL/Redis đã lưu, vì vậy hãy sao lưu trước khi thực hiện thao tác đó.
